@@ -29,7 +29,7 @@
 | `courage-to-be-disliked` | 《被讨厌的勇气》 | 已拆上线 |
 | `nonviolent-communication` | 《非暴力沟通》 | 本书（已拆上线） |
 | `positive-discipline` + `positive-discipline-classroom` | 《正面管教》+《教室里的正面管教》（双书合拆） | 已拆上线 |
-| `energy-management` | 《精力管理》 | 已下载本地，等指令拆 |
+| `energy-management` | 《精力管理》 | 已拆上线 |
 
 ## 拆解边界
 
