@@ -42,4 +42,4 @@ flowchart TD
 - **心里已经想好底线，嘴上却像吵架或讨好时** → 用本书：观察—感受—需要—请求，或低电量免谈句。
 - **好好说了、也允许他说了不，他下次还是反复犯同一个具体问题（如上课总离座、刷牙拖拉）时** → 靠第 3 本《正面管教》（团长战术卡）建日常流程与环境动作，不靠把四步话越说越长。
 
-<div class="callout tip"><span class="callout-title">下一本已上线</span><p>第 3 本《正面管教》×《教室里的正面管教》（团长战术库）：<a href="https://jun864-runner.github.io/positive-discipline/">打开正面管教作战手册</a>。第 4 本《精力管理》（后勤补给）：<a href="https://jun864-runner.github.io/energy-management/">打开精力管理作战手册</a>。</p></div>
+<div class="callout tip"><span class="callout-title">后续已上线</span><p>第 3 本《正面管教》×《教室里的正面管教》（团长战术库）：<a href="https://jun864-runner.github.io/positive-discipline/">打开正面管教作战手册</a>。第 4 本《精力管理》（后勤补给）：<a href="https://jun864-runner.github.io/energy-management/">打开精力管理作战手册</a>。第 5 本《如何说孩子才会听，怎么听孩子才肯说》（情报监听站）：<a href="https://jun864-runner.github.io/how-to-talk-so-kids-will-listen/">打开情报监听站作战手册</a>。</p></div>
